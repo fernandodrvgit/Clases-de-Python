@@ -1,0 +1,407 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "80a02a88-95e1-4cae-9294-7aa69cc224a7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "8\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Voy a sumar dos números\n",
+    "x=3\n",
+    "y=5\n",
+    "z=x+y #Aquí es donde se suman los dos números\n",
+    "print(z)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "2a9ca9ff-e497-4f0c-9816-561e8bf37836",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'Un $ vale 1.12 €'"
+      ]
+     },
+     "execution_count": 2,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "'Un {2} vale {1} {0}'.format('€', 1.12, '$')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "3796b61f-bc4c-4fb1-8ba0-ad222ab12750",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'Un 1.12 vale $ €'"
+      ]
+     },
+     "execution_count": 3,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "'Un {1} vale {2} {0}'.format('€', 1.12, '$')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "e68cc877-9fb6-4ed8-9a3b-6ff6d44f300d",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'Un € vale 1.12 $'"
+      ]
+     },
+     "execution_count": 4,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    " 'Un {moneda1} vale {cambio} {moneda2}'.format(moneda1 = '€', cambio = 1.12, moneda2 = '$')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "f9babf92-4d7d-449f-abdd-4fd7e53df07e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5\n"
+     ]
+    }
+   ],
+   "source": [
+    "'''\n",
+    "Esto es para escribir comentarios multilinea\n",
+    "Por ejemplo esto es lo que estoy haciendo ahora\n",
+    "'''\n",
+    "print(5)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "f352690e-fa65-471f-89b5-d558145f643e",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "IndentationError",
+     "evalue": "unexpected indent (4259309324.py, line 2)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[10]\u001b[39m\u001b[32m, line 2\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31m'Un {2} vale {1} {0}'.format('€', 1.12, '$')\u001b[39m\n    ^\n\u001b[31mIndentationError\u001b[39m\u001b[31m:\u001b[39m unexpected indent\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Ejemplo format:\n",
+    " 'Un {2} vale {1} {0}'.format('€', 1.12, '$')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "24791c85-6b53-4f66-a63c-0f875626c983",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "unterminated string literal (detected at line 3) (3812311910.py, line 3)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[12]\u001b[39m\u001b[32m, line 3\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mint('hola) #esta linea tiene que dar error\u001b[39m\n        ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m unterminated string literal (detected at line 3)\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Conversión de tipos de datos\n",
+    "int('12') #convierto una cadena a entero\n",
+    "int('hola) #esta linea tiene que dar error"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "3ef8f3f4-9d39-49dd-80ed-bf22567bff0b",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'1234'"
+      ]
+     },
+     "execution_count": 13,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "#conversion a tipo Cadena con str(valor)\n",
+    "str('1234')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "97cdb127-b635-4f55-b674-40555191eea2",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Que lenguaje te gusta más python\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Entrada por terminal: input()\n",
+    "strLenguaje= input('Que lenguaje te gusta más')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "c52c71de-237c-407a-b57c-3207a3506f77",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "dame un número 3\n",
+      "dame otro número 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "35\n"
+     ]
+    }
+   ],
+   "source": [
+    "#Valor devuelto por input\n",
+    "x=input('dame un número')\n",
+    "y=input('dame otro número')\n",
+    "z=x+y\n",
+    "print(z)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "cf127400-07f9-41ea-867b-e5aec73ac6f7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "dame un número 3\n",
+      "dame otro número 5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "8\n"
+     ]
+    }
+   ],
+   "source": [
+    "##Valor devuelto por input\n",
+    "#Lo convierto a entero para que los sume como numeros\n",
+    "x=int(input('dame un número'))#si pongo una cadenada error\n",
+    "y=int(input('dame otro número'))\n",
+    "z=x+y #Nos va a concatenar los números en vez de sumarlos, ya que la función input siempre devuelve str\n",
+    "print(z)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "30ece887-e17f-4769-8263-facbe38f2eec",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "2c6a3786-f0c1-4f71-9565-54dfefeb8198",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Dime tu edad 33\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "En edad de trabajar\n"
+     ]
+    }
+   ],
+   "source": [
+    "#condicionales con if elif y else\n",
+    "edad=int(input('Dime tu edad'))\n",
+    "if(edad<18):\n",
+    "    print(\"Menor de Edad\")\n",
+    "elif(edad>= 18 and edad<65):\n",
+    "    print(\"En edad de trabajar\")\n",
+    "elif(edad>=18 and edad<45):\n",
+    "    print(\"Edad media\")\n",
+    "else:\n",
+    "    print('Está jubilado')\n",
+    "    print('Por fin')"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "a77cb449-7e1a-45fc-9f39-e0d13e9325d1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Introduce un número: 1\n",
+      "Introduce un número: 3\n",
+      "Introduce un número: 4\n",
+      "Introduce un número: 6\n",
+      "Introduce un número: 0\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Vamos a salir porque ya se ha metido el 0\n"
+     ]
+    }
+   ],
+   "source": [
+    "#while:bucle condicional\n",
+    "#Pregunta al usuario por un número hasta que introduce 0.\n",
+    "while True:\n",
+    "    num=int(input('Introduce un número:'))\n",
+    "    if num==0:\n",
+    "        print(\"Vamos a salir porque ya se ha metido el 0\")\n",
+    "        break"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "a045d666-d871-452a-898f-22b71e07334f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "6\n"
+     ]
+    }
+   ],
+   "source": [
+    "i=5\n",
+    "i=i+1\n",
+    "print(i)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 39,
+   "id": "6d3ff9c7-15b8-469b-876e-d133efc0ecf5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "0\n",
+      "1\n",
+      "2\n",
+      "3\n"
+     ]
+    }
+   ],
+   "source": [
+    "i=0\n",
+    "while(i<4):\n",
+    "    print(i)\n",
+    "    i+=1\n",
+    "    if 1>4:\n",
+    "        break"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c142a798-836a-4e84-82fd-abebed357029",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.4"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
